@@ -1,0 +1,80 @@
+lato-regular {
+   font-family: "Lato", sans-serif;
+   font-weight: 900;
+   font-style: normal;
+}
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   background: #f2f2f2;
+   padding: 40px;
+}
+
+.pricing-table {
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+}
+
+.card {
+   background: white;
+   padding: 30px 20px;
+   width: 200px;
+   border-radius: 10px;
+   box-shadow: 0 0 10px #aaa;
+   text-align: center;
+   transition: transform 1s ease;
+}
+
+.card h2 {
+   font-size: 18px;
+   margin-bottom: 10px;
+}
+
+.price {
+   font-size: 32px;
+   font-weight: bold;
+   margin-bottom: 5px;
+}
+
+.subtitle {
+   color: gray;
+   margin-bottom: 20px;
+}
+
+.card ul {
+   list-style: none;
+   text-align: left;
+   margin-bottom: 20px;
+}
+
+.card ul li {
+   margin: 5px 0;
+}
+
+.btn {
+   padding: 10px 20px;
+   color: white;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+.red { background: #d01d52; }
+.orange { background: #e6982d; }
+.blue { background: #2a74aa; }
+.green { background: #4bc241; }
+
+.enterprise { border-top: 4px solid #d01d52; }
+.professional { border-top: 4px solid #e6982d; }
+.standart { border-top: 4px solid #2a74aa; }
+.basic { border-top: 4px solid #4bc241; }
+
+.card:hover {
+   transform: scale(1.15);
+}
